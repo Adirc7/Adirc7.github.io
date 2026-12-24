@@ -6,6 +6,7 @@
 <meta name="description" content="A ten-chapter science fiction story by Adithya Bandara, in English and Sinhala. The year is 4600, the gates between the worlds are closing, and a signal is coming from beside the black hole.">
 <meta name="author" content="Adithya Bandara">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0b1214">
 <link rel="canonical" href="https://adirc7.github.io/echo-archive/">
 <meta property="og:type" content="article">
@@ -60,7 +61,9 @@ img{max-width:100%;display:block}h1,h2,h3{margin:0;font-weight:700}a{color:inher
 .toc nav{position:absolute;right:0;top:calc(100% + 8px);width:min(320px,88vw);max-height:calc(100vh - 90px);overflow:auto;background:var(--night);border:1px solid #35474b;padding:6px 0}
 .toc a{display:flex;gap:12px;align-items:baseline;padding:10px 18px;text-decoration:none}.toc a:hover{background:#1b2a2e}.toc i{font:700 20px/1 var(--show);color:var(--gold);width:22px;flex:none}
 .lang{display:flex;border:1.5px solid var(--gold);flex:none}.lang button{background:none;border:0;padding:0 14px;min-height:44px;cursor:pointer;font-weight:600}.lang button[aria-pressed=true]{background:var(--gold);color:#17211f}
+@media(max-width:700px){.toc{position:static}.toc nav{left:max(16px,3vw);right:max(16px,3vw);width:auto;top:100%;max-height:calc(100dvh - 78px)}.toc a{padding-block:11px;font-size:17px}}
 @media(max-width:520px){.bar>div{gap:8px}.bar .home{font-size:19px}.lang button{padding:0 10px}.toc summary{padding-inline:2px}}
+@media(max-width:350px){.bar>div{gap:5px}.bar .home{font-size:17px}.bar{font-size:15px}.lang button{padding:0 7px}.toc summary::after{margin-left:5px}}
 </style>
 <div class="bar" id="top"><div>
 <a class="home" href="#top">Echo Archive</a>
